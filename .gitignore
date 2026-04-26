@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Certs (NEVER commit)
+web/certs/
+*.p12
+*.pem
+*.cer
+*.key
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+build/
+*.log
+.pnpm-store/
+
+# iOS
+ios/CityWallet.xcodeproj/xcuserdata/
+ios/CityWallet.xcodeproj/project.xcworkspace/xcuserdata/
+ios/CityWallet/DerivedData/
+*.xcuserstate
+
+# Misc
+.vercel
+.turbo
+coverage/

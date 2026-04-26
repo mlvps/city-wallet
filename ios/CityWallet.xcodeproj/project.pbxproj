@@ -1,0 +1,395 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		029F80EB79EB45A0EFF50FEB /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6955B5617DF2FABB4BD4610E /* WeatherService.swift */; };
+		28B4FA458CF809E481625716 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C09A537ED933D6013F4FE3E5 /* APIClient.swift */; };
+		3154F2D3D4009668C14829CD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B4F0A4927D67EC8637BA6ED /* ContentView.swift */; };
+		46C2F9D166983318C8165D53 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90A4E7CDAAE26F770D354BC8 /* Assets.xcassets */; };
+		5B5953EC0561772098953A8D /* CardDeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8FBAEB84783D0FE6B2B131D /* CardDeckView.swift */; };
+		5F052141238D16D30361F006 /* WalletService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220CC95D58D774D46505E83C /* WalletService.swift */; };
+		655FEFDEE7DF91EBF5DE3AA1 /* QRCodeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D22DE222C8C158B0F58A8FC /* QRCodeSheet.swift */; };
+		67571441D9E70D1D339A9A79 /* IntentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB4D246B0147BAAF6539C72 /* IntentService.swift */; };
+		7E0450ADFCF4B26A29054290 /* OfferCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBECC6212BD676F64EB2920E /* OfferCardView.swift */; };
+		93CE764008C6DC95B4F878BC /* ExpandedSavedListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E55E463FACF9BBFF5A61D76B /* ExpandedSavedListView.swift */; };
+		9F06BC906CAC96363C61CC5C /* CityWalletApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEBA2C3A11DB3E63A604DC38 /* CityWalletApp.swift */; };
+		A656045B60DCE5F66194343E /* SavedStackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5D4F98EF9BCA647AE23AC1 /* SavedStackView.swift */; };
+		CB221EB6E7C21C0D73520769 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2254DDA7DBD51BDE4689B0E0 /* LocationService.swift */; };
+		E19D66A19D0A0FBADF34391B /* WalletPocketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B890CB43B833E315D0AF94F /* WalletPocketView.swift */; };
+		E1BC2678EA5CC1C89D9C96A8 /* MerchantMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF624FB700410662A1584D67 /* MerchantMapView.swift */; };
+		EBFF080D2B932CF096DD3097 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3FD2F131D35B75940113B8D /* Models.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0F5D4F98EF9BCA647AE23AC1 /* SavedStackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedStackView.swift; sourceTree = "<group>"; };
+		0FB4D246B0147BAAF6539C72 /* IntentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentService.swift; sourceTree = "<group>"; };
+		220CC95D58D774D46505E83C /* WalletService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletService.swift; sourceTree = "<group>"; };
+		2254DDA7DBD51BDE4689B0E0 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		3755EA2CEFAC8EA19B4C412C /* CityWallet.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CityWallet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B4F0A4927D67EC8637BA6ED /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5F094B22155426A562F79A31 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6955B5617DF2FABB4BD4610E /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		7B890CB43B833E315D0AF94F /* WalletPocketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletPocketView.swift; sourceTree = "<group>"; };
+		7D22DE222C8C158B0F58A8FC /* QRCodeSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeSheet.swift; sourceTree = "<group>"; };
+		90A4E7CDAAE26F770D354BC8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A3FD2F131D35B75940113B8D /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BEBA2C3A11DB3E63A604DC38 /* CityWalletApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityWalletApp.swift; sourceTree = "<group>"; };
+		C09A537ED933D6013F4FE3E5 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		CF624FB700410662A1584D67 /* MerchantMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MerchantMapView.swift; sourceTree = "<group>"; };
+		D0FCF54CEA9761AC10AA30D2 /* CityWallet.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CityWallet.entitlements; sourceTree = "<group>"; };
+		D8FBAEB84783D0FE6B2B131D /* CardDeckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardDeckView.swift; sourceTree = "<group>"; };
+		E55E463FACF9BBFF5A61D76B /* ExpandedSavedListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpandedSavedListView.swift; sourceTree = "<group>"; };
+		EBECC6212BD676F64EB2920E /* OfferCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferCardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4FAE3C5977BDE4E795A72D9C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C09A537ED933D6013F4FE3E5 /* APIClient.swift */,
+				0FB4D246B0147BAAF6539C72 /* IntentService.swift */,
+				2254DDA7DBD51BDE4689B0E0 /* LocationService.swift */,
+				220CC95D58D774D46505E83C /* WalletService.swift */,
+				6955B5617DF2FABB4BD4610E /* WeatherService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9DBA20708F6643EB880DD13F = {
+			isa = PBXGroup;
+			children = (
+				EA047137F77A231839C6595B /* CityWallet */,
+				ABFFD74DF7588C664B2C1290 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ABFFD74DF7588C664B2C1290 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3755EA2CEFAC8EA19B4C412C /* CityWallet.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CC45865A39DC6D37EC736130 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D8FBAEB84783D0FE6B2B131D /* CardDeckView.swift */,
+				E55E463FACF9BBFF5A61D76B /* ExpandedSavedListView.swift */,
+				CF624FB700410662A1584D67 /* MerchantMapView.swift */,
+				EBECC6212BD676F64EB2920E /* OfferCardView.swift */,
+				7D22DE222C8C158B0F58A8FC /* QRCodeSheet.swift */,
+				0F5D4F98EF9BCA647AE23AC1 /* SavedStackView.swift */,
+				7B890CB43B833E315D0AF94F /* WalletPocketView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DE17AC446395002E75822D5E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A3FD2F131D35B75940113B8D /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EA047137F77A231839C6595B /* CityWallet */ = {
+			isa = PBXGroup;
+			children = (
+				90A4E7CDAAE26F770D354BC8 /* Assets.xcassets */,
+				D0FCF54CEA9761AC10AA30D2 /* CityWallet.entitlements */,
+				BEBA2C3A11DB3E63A604DC38 /* CityWalletApp.swift */,
+				5B4F0A4927D67EC8637BA6ED /* ContentView.swift */,
+				5F094B22155426A562F79A31 /* Info.plist */,
+				DE17AC446395002E75822D5E /* Models */,
+				4FAE3C5977BDE4E795A72D9C /* Services */,
+				CC45865A39DC6D37EC736130 /* Views */,
+			);
+			path = CityWallet;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E9300969C9AA2F93F0600B9D /* CityWallet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81C12E98DC5AC5A07589CC47 /* Build configuration list for PBXNativeTarget "CityWallet" */;
+			buildPhases = (
+				27176137C03427303F123BF1 /* Sources */,
+				77BDB7B4A082A978DEAAAA7D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CityWallet;
+			packageProductDependencies = (
+			);
+			productName = CityWallet;
+			productReference = 3755EA2CEFAC8EA19B4C412C /* CityWallet.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C46F4336A34527CAB3942736 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E9300969C9AA2F93F0600B9D = {
+						DevelopmentTeam = 835SP4JHMH;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 75E6AA8DD24AFD8D9D0AF123 /* Build configuration list for PBXProject "CityWallet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9DBA20708F6643EB880DD13F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ABFFD74DF7588C664B2C1290 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E9300969C9AA2F93F0600B9D /* CityWallet */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		77BDB7B4A082A978DEAAAA7D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46C2F9D166983318C8165D53 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		27176137C03427303F123BF1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28B4FA458CF809E481625716 /* APIClient.swift in Sources */,
+				5B5953EC0561772098953A8D /* CardDeckView.swift in Sources */,
+				9F06BC906CAC96363C61CC5C /* CityWalletApp.swift in Sources */,
+				3154F2D3D4009668C14829CD /* ContentView.swift in Sources */,
+				93CE764008C6DC95B4F878BC /* ExpandedSavedListView.swift in Sources */,
+				67571441D9E70D1D339A9A79 /* IntentService.swift in Sources */,
+				CB221EB6E7C21C0D73520769 /* LocationService.swift in Sources */,
+				E1BC2678EA5CC1C89D9C96A8 /* MerchantMapView.swift in Sources */,
+				EBFF080D2B932CF096DD3097 /* Models.swift in Sources */,
+				7E0450ADFCF4B26A29054290 /* OfferCardView.swift in Sources */,
+				655FEFDEE7DF91EBF5DE3AA1 /* QRCodeSheet.swift in Sources */,
+				A656045B60DCE5F66194343E /* SavedStackView.swift in Sources */,
+				E19D66A19D0A0FBADF34391B /* WalletPocketView.swift in Sources */,
+				5F052141238D16D30361F006 /* WalletService.swift in Sources */,
+				029F80EB79EB45A0EFF50FEB /* WeatherService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0341E3AAA66282C774A54473 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 835SP4JHMH;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		07B954FC55569E6EE03B1237 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = CityWallet/CityWallet.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = CityWallet/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.melvinmorina.citywallet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AC256897C745E4A846DBC8EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = CityWallet/CityWallet.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = CityWallet/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.melvinmorina.citywallet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		ECA7F41A4C3EC3ED1C224043 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 835SP4JHMH;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		75E6AA8DD24AFD8D9D0AF123 /* Build configuration list for PBXProject "CityWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECA7F41A4C3EC3ED1C224043 /* Debug */,
+				0341E3AAA66282C774A54473 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		81C12E98DC5AC5A07589CC47 /* Build configuration list for PBXNativeTarget "CityWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC256897C745E4A846DBC8EC /* Debug */,
+				07B954FC55569E6EE03B1237 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C46F4336A34527CAB3942736 /* Project object */;
+}
